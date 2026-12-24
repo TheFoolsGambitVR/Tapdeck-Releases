@@ -112,3 +112,34 @@ body:has(dialog[open]){overflow:hidden}
 .micTest i{height:12px;background:repeating-linear-gradient(90deg,transparent 0 5px,#292930 5px 8px),linear-gradient(90deg,#61cc9d 45%,#545460 45%);flex:1;min-width:72px}
 .micStatus{color:var(--tone);gap:8px}
 @media(max-width:800px){.ports{grid-template-columns:1fr}.appHead{font-size:18px}.mock{font-size:14px}.choice{padding:12px 10px}}
+
+/* Section navigation */
+:root{--header:72px;--steps:68px}
+.guidePage{--header:0px}
+body:not(.guidePage)>header.wrap{position:sticky;top:0;z-index:6;background:#0f0b17f7;width:100%;padding-inline:max(6%,calc((100% - 1140px)/2));height:var(--header);border-bottom:1px solid #382b46}
+header nav a[aria-current]{color:#ffbba7}
+main>section[id]{scroll-margin-top:var(--header)}
+#setup{border-top:1px solid #382b46}
+.guide .setupTitle{font-size:clamp(36px,5vw,56px);letter-spacing:-.055em}
+.guide .jump{position:sticky;top:var(--header);z-index:4;min-height:var(--steps);padding:10px 0;gap:8px;flex-wrap:nowrap;overflow-x:auto;background:#0f0b17fa;border-bottom:1px solid #49365d;margin-bottom:0;scrollbar-width:thin}
+.guide .jump a{flex:none}
+.guide .jump a[aria-current]{background:#ffbba7;color:#23132f;font-weight:650}
+.guide section{scroll-margin-top:calc(var(--header) + var(--steps) + 4px)}
+.guide .jump+section{border-top:none}
+@media(max-width:720px){
+ :root{--header:98px;--steps:62px}
+ body:not(.guidePage)>header.wrap{flex-direction:column;justify-content:center;gap:7px;padding-inline:2%}
+ header.wrap nav{gap:clamp(9px,3vw,18px);font-size:clamp(12px,3.3vw,14px)}
+ header.wrap nav a[href^="#"]{display:inline}
+ .guide .jump a{font-size:14px;padding:7px 11px}
+}
+@media(min-width:721px) and (max-width:930px){
+ header.wrap nav a[href="#features"]{display:inline}
+ header.wrap nav .gh{display:none}
+}
+@media(prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ .arrive{animation:arrive .5s cubic-bezier(.2,.7,.25,1) both}
+ @keyframes arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+}
+@media print{.guide .jump,body:not(.guidePage)>header.wrap{position:static}.arrive{animation:none}}
