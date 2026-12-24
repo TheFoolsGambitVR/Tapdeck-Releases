@@ -58,3 +58,36 @@ body:has(dialog[open]){overflow:hidden}
 #full{display:block;margin:auto;max-width:95vw;width:auto;height:auto;max-height:calc(95dvh - 85px)}
 @media(max-width:720px){.shots{grid-template-columns:1fr;gap:20px}nav a[href="#features"]{display:none}.gallery{padding:30px 0}.viewer{font-size:14px;gap:5px}}
 @media(max-width:440px){nav a[href="#news"]{display:none}nav a[href="#screenshots"]{display:inline}}
+
+.setupLink,.guide a:not(.brand),.guidePage nav a{color:#ffbba7}
+.setupLink{display:inline-block;margin-top:15px;font-weight:600}
+.setupLink:hover,.guide a:hover,.guidePage nav a:hover{text-decoration:underline}
+.guidePage{background:radial-gradient(ellipse 65% 520px at 85% 0,#36195a,transparent),#0f0b17}
+.guide{max-width:920px;padding:42px 0 70px;color:#ded3eb;font-size:17px;line-height:1.65}
+.guide h1,.guide h2{color:#fff6f3}
+.guide h1{font-size:clamp(39px,6vw,68px);margin-bottom:18px}
+.guide h2{font-size:clamp(23px,3vw,30px);line-height:1.25;margin:0 0 16px}
+.guide h2 span{color:#ffbba7;margin-right:12px;font-size:.76em;letter-spacing:0}
+.guide section{border-top:1px solid #423151;padding:32px 0;scroll-margin-top:12px}
+.guide ol,.guide ul{margin:12px 0 0;padding-left:24px}
+.guide li{color:inherit;padding-left:5px}
+.guide li::marker{font-weight:650}
+.guide p+p{margin-top:14px}
+.guide .jump{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 34px}
+.jump a{background:#261b36;border-radius:10px;padding:7px 15px;font-size:15px}
+.route{display:flex;align-items:center;justify-content:space-evenly;gap:10px;padding:24px 18px;background:linear-gradient(115deg,#301b49,#20152f);border:1px solid #553875;border-radius:18px;margin:28px 0 12px;text-align:center}
+.route b{font-size:16px;color:#fff6f3}.route span{color:#ffbba7;font-size:22px}
+.guide dl{background:#1c1429;border-radius:16px;padding:6px 22px;margin:16px 0}
+.guide dl div{display:grid;grid-template-columns:30% 1fr;padding:15px 0;gap:14px}
+.guide dl div+div{border-top:1px solid #423151}
+.guide dt{font-weight:650;color:#ffbba7}.guide dd{margin:0}
+.guide .test{margin:20px 0 0;padding:12px 18px;border-left:3px solid #ffbba7;background:#21162f;border-radius:0 10px 10px 0}
+.guide details{background:#1c1429;border-radius:12px;margin:10px 0;padding:15px 20px}
+.guide summary{cursor:pointer;font-weight:650;color:#fff6f3}
+.guide summary::marker{color:#ffbba7}.guide details p{padding-top:12px}
+.guide .refs{font-size:15px}
+@media(max-width:930px){nav{gap:17px}nav a[href="#features"]{display:none}}
+@media(max-width:615px){nav a[href="#news"]{display:none}}
+@media(max-width:520px){nav a[href="#screenshots"]{display:none}.guide{padding-top:25px;font-size:16px}.guide dl div{display:block}.guide dt{margin-bottom:4px}.route{flex-direction:column;gap:0;padding:15px}.route span{transform:rotate(90deg)}}
+@media(max-width:380px){nav a[href="setup.html"],.guidePage nav a{display:inline}}
+.guide .jump a{display:inline-block}

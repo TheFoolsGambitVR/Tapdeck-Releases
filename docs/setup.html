@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f0b17">
+<title>Set up Tapdeck for Discord and VRChat on Windows</title>
+<meta name="description" content="Install VAC Lite and send your microphone and Tapdeck sounds to Discord or VRChat on Windows. Test your audio and fix feedback.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body class="guidePage">
+<header class="wrap"><a class="brand" href="./"><img src="icon.png" width="40" height="40" alt="">Tapdeck</a>
+<nav><a href="./">← Downloads</a></nav></header>
+<main class="wrap guide">
+<h1>Set up <em>voice chat</em></h1>
+<p>Use Tapdeck on Windows to send your voice and soundboard through one microphone in Discord or the PC version of VRChat. For local playback alone, skip the cable and leave <strong>Voice chat</strong> off.</p>
+<div class="route"><b>Mic + sounds</b><span aria-hidden="true">→</span><b>Tapdeck</b><span aria-hidden="true">→</span><b>VAC Line 1</b><span aria-hidden="true">→</span><b>Discord or VRChat</b></div>
+<p>Keep your headphones as the listening device. The cable carries only what you want others to hear.</p>
+<nav class="jump" aria-label="Setup steps"><a href="#vac">Install VAC</a><a href="#tapdeck">Tapdeck</a><a href="#discord">Discord</a><a href="#vrchat">VRChat</a><a href="#help">Troubleshooting</a></nav>
+<section id="vac">
+<h2><span>01</span>Install Virtual Audio Cable Lite</h2>
+<p>VAC Lite is optional and intended for private, noncommercial home use. If <strong>Line 1 (Virtual Audio Cable)</strong> is already installed, skip to <a href="#tapdeck">Tapdeck settings</a>.</p>
+<ol>
+<li>Note your current Windows microphone and playback device. Close Discord and VRChat so they can detect the new cable when you reopen them.</li>
+<li>Run <a href="https://github.com/TheFoolsGambitVR/Tapdeck-Releases/releases/latest/download/TapdeckSetup.exe">TapdeckSetup.exe</a> and select <strong>Install Virtual Audio Cable Lite 4.71</strong>. You can run setup again if you skipped this earlier.</li>
+<li>Review the VAC installer’s licence and administrator prompt. Complete installation and restart Windows if prompted.</li>
+<li>Open <strong>Windows Settings → System → Sound</strong>. Look for Line 1 in both the input and output lists. Keep your usual Windows defaults and restore them if they changed.</li>
+</ol>
+<p class="test"><strong>Why two entries?</strong> Tapdeck sends audio into the playback end of Line 1. Your chat app picks it up from the recording end. Both ends have the same name.</p>
+</section>
+<section id="tapdeck">
+<h2><span>02</span>Connect Tapdeck</h2>
+<p>Open the gear icon, find <strong>Audio</strong> and select <strong>Refresh devices</strong>. Choose these three devices.</p>
+<dl>
+<div><dt>Input device</dt><dd>Your physical microphone, such as your headset mic. Keep Line 1 out of this field to avoid feedback.</dd></div>
+<div><dt>Local output</dt><dd>Your headphones or VR headset. Right-click a pad and toggle <strong>Hear locally</strong> to choose whether you hear that sound yourself.</dd></div>
+<div><dt>Virtual microphone</dt><dd><strong>VAC Lite — Line 1 (Virtual Audio Cable)</strong>. This is where Tapdeck sends the mix.</dd></div>
+</dl>
+<p>Return to the soundboard, choose <strong>Add sounds</strong> and load a short clip. Turn on <strong>Voice chat</strong> in the bottom bar after selecting your devices. Changing the microphone can switch it off again.</p>
+<p><strong>Want sounds only?</strong> Enable <strong>Disable input mic</strong> in Audio and keep Voice chat on. Tapdeck will send your clips without capturing your voice.</p>
+<p class="test">Choose the app you use below. If you use both, repeat the input selection in each. Both apps can receive the same mix whenever their microphones are open.</p>
+</section>
+<section id="discord">
+<h2><span>03</span>Discord</h2>
+<ol>
+<li>Open Discord desktop and select the gear beside your username. Go to <strong>User Settings → Voice &amp; Video → Voice</strong>.</li>
+<li>Set <strong>Input Device</strong> to <strong>Line 1 (Virtual Audio Cable)</strong>. Set <strong>Output Device</strong> to your headphones.</li>
+<li>Under <strong>Mic Test</strong>, select <strong>Let’s Check</strong>. Say a few words, then play a short pad. Listen for both in the test playback, then stop the test.</li>
+</ol>
+<p class="test"><strong>Using Push to Talk?</strong> In a call, hold the talk key for the entire clip. A soundboard shortcut alone won’t open Discord’s mic.</p>
+</section>
+<section id="vrchat">
+<h2><span>04</span>VRChat on PC</h2>
+<ol>
+<li>Start VRChat with your headset connected. Open <strong>Settings → Audio</strong> and choose <strong>Line 1 (Virtual Audio Cable)</strong> as your microphone. Keep game audio on your headset.</li>
+<li>Open the Quick Menu and check the mic icon. If it’s crossed out, unmute. If you use Push to Talk, hold it while the sound plays.</li>
+<li>In a private instance, say a few words and play a quiet clip. Ask a friend to confirm they hear both. Adjust the pad volume in Tapdeck if the clip overpowers your voice.</li>
+</ol>
+<p class="test"><strong>OSC is optional.</strong> Voice chat works without it. Enable OSC only if you want avatar controls or movement to trigger sounds. A standalone Quest session cannot select a Windows virtual cable.</p>
+</section>
+<section id="help">
+<h2>Having trouble?</h2>
+<details><summary>Line 1 is missing</summary><p>Check that both Line 1 devices are enabled in Windows Sound. Reopen your chat app and select <strong>Refresh devices</strong> in Tapdeck. If neither device appears, rerun setup and check that the VAC installer finished.</p></details>
+<details><summary>I hear the pad, but nobody else does</summary><p>Local playback is separate from the chat feed. Confirm <strong>Voice chat</strong> is on, Tapdeck’s virtual microphone is VAC Lite and the chat app’s input is Line 1. Check mute and Push to Talk. If speech works but clips cut out, briefly test with voice noise suppression off and compare.</p></details>
+<details><summary>People hear my clips but not my voice</summary><p>Clear <strong>Disable input mic</strong>, select your physical mic and turn Voice chat back on. Check your headset mute switch and the pad’s <strong>Mute voice</strong> option.</p></details>
+<details><summary>I hear echoes, buzzing or repeating audio</summary><p>Turn off <strong>Voice chat</strong> first. Use headphones and keep Line 1 out of Tapdeck’s input and local output. Check that Windows is not monitoring Line 1 through “Listen to this device”. If you use Voicemeeter, make sure the strip receiving Line 1 does not feed the bus Tapdeck uses as its microphone. Check for a second monitoring path before turning Voice chat back on.</p></details>
+<details><summary>How do I go back to my regular microphone?</summary><p>Turn off <strong>Voice chat</strong> in Tapdeck and choose your physical microphone again in Discord or VRChat. <strong>Stop all</strong> ends sound playback but leaves Voice chat active. You can leave the cable installed.</p></details>
+</section>
+<p class="refs">Official help &nbsp; <a href="https://vac.muzychenko.net/en/usage.htm">Virtual Audio Cable</a> · <a href="https://support.discord.com/hc/en-us/articles/360020641332-Mic-Testing">Discord mic test</a> · <a href="https://help.vrchat.com/hc/en-us/articles/1500002248141-My-microphone-isn-t-working">VRChat microphone</a></p>
+</main>
+</body></html>
