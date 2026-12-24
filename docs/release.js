@@ -25,3 +25,33 @@ async function latest() {
   if (notes.length) document.querySelector('#notes').replaceChildren(...notes)
 }
 latest().catch(() => {})
+
+const viewer = document.querySelector('dialog')
+const shots = [...document.querySelectorAll('.shots a')]
+if (viewer && viewer.showModal) {
+  let current = 0
+  const full = viewer.querySelector('#full')
+  function display(index) {
+    current = (index + shots.length) % shots.length
+    const link = shots[current]
+    full.src = link.href
+    full.alt = link.querySelector('img').alt
+    viewer.querySelector('#shotTitle').textContent = link.textContent
+  }
+  shots.forEach((link,index) => link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+    event.preventDefault()
+    display(index)
+    viewer.showModal()
+  }))
+  viewer.querySelector('#close').onclick = () => viewer.close()
+  viewer.querySelector('#prev').onclick = () => display(current - 1)
+  viewer.querySelector('#next').onclick = () => display(current + 1)
+  viewer.addEventListener('keydown', event => {
+    if (event.key === 'ArrowRight') display(current + 1)
+    if (event.key === 'ArrowLeft') display(current - 1)
+  })
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close()
+  })
+}

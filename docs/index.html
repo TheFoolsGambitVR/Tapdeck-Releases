@@ -7,12 +7,12 @@
 <title>Tapdeck — Windows soundboard for voice chat and roleplay</title>
 <meta name="description" content="Bring your own sounds to voice chat and VRChat. Download Tapdeck for Windows and create character profiles, trigger clips with hotkeys and mix audio live.">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
-<script defer src="release.js"></script>
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="release.js?v=2"></script>
 </head>
 <body>
 <header class="wrap"><a class="brand" href="./"><img src="icon.png" width="40" height="40" alt="">Tapdeck</a>
-<nav><a href="#features">Features</a><a href="#news">What’s new</a><a class="gh" href="https://github.com/TheFoolsGambitVR/Tapdeck-Releases">GitHub ↗</a></nav></header>
+<nav><a href="#screenshots">Screenshots</a><a href="#features">Features</a><a href="#news">What’s new</a><a class="gh" href="https://github.com/TheFoolsGambitVR/Tapdeck-Releases">GitHub ↗</a></nav></header>
 <main>
 <section class="hero"><div class="wrap split">
 <div class="copy">
@@ -34,6 +34,19 @@
 <svg viewBox="0 0 40 40"><rect x="14" y="4" width="12" height="21" rx="6"/><path d="M8 18a12 12 0 0 0 24 0M20 31v5m-6 0h12"/></svg>
 <svg viewBox="0 0 40 40"><path d="M20 33 6 19C-2 9 12 1 20 12c8-11 22-3 14 7Z"/></svg>
 </div></div></div></div></section>
+<section class="wrap gallery" id="screenshots" aria-labelledby="gallery-heading">
+<h2 id="gallery-heading">Inside Tapdeck</h2>
+<div class="shots">
+<a href="preview.png"><img src="preview.png" alt="Ambience soundboard with hotkeys, a shuffled folder and the effects sidebar" width="980" height="610" loading="lazy"><span>Soundboard and effects</span></a>
+<a href="profiles.png"><img src="profiles.png" alt="Pilot profile with separate levels for breathing and radio static" width="940" height="590" loading="lazy"><span>Character profiles</span></a>
+<a href="mixer.png"><img src="mixer.png" alt="Sound activity mixer with volume, pause and stop controls for each clip" width="940" height="670" loading="lazy"><span>Live mixer</span></a>
+<a href="footsteps.png"><img src="footsteps.png" alt="VRChat automatic footstep settings with separate timings for walking and running" width="940" height="740" loading="lazy"><span>VRChat footsteps</span></a>
+</div>
+<dialog aria-labelledby="shotTitle">
+<div class="viewer"><button type="button" id="prev" aria-label="Previous screenshot">‹</button><strong id="shotTitle" aria-live="polite"></strong><button type="button" id="next" aria-label="Next screenshot">›</button><button type="button" id="close" aria-label="Close viewer" autofocus>×</button></div>
+<img id="full" alt="">
+</dialog>
+</section>
 <section class="wrap features" id="features" aria-label="Features">
 <article><h2>Soundboard</h2><p>Trim clips on a waveform, add effects and assign shortcuts. Shuffle a folder of sounds with one key.</p></article>
 <article><h2>Character profiles</h2><p>Give each character a voice, a background loop and an entrance cue. Switch them all on with one hotkey.</p></article>

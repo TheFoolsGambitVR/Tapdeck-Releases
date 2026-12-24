@@ -39,3 +39,22 @@ footer{font-size:14px;color:#b6a7c7}
 @media(max-width:900px){.split{min-height:470px}h1{font-size:5.2vw}.copy p{max-width:95%}.features{gap:3%}h2{font-size:19px}}
 @media(max-width:720px){header{height:74px}.brand{font-size:21px;gap:7px}.brand img{width:32px;height:32px}nav{gap:17px;font-size:14px}.gh{display:none}.split{display:flex;flex-direction:column;padding:36px 0 60px;gap:36px}.copy{text-align:center}.copy p{margin:19px auto 24px;max-width:420px}.download{margin:auto;font-size:17px}.art{width:min(70%,295px)}h1{font-size:min(10vw,56px)}.hero{background-size:auto 52%,100% 70%;background-position:center bottom}.features{grid-template-columns:1fr;gap:26px}.features,.news,footer{padding:32px 0}}
 @media(max-width:380px){nav a:first-child{display:none}.download{padding:14px 16px}}
+
+.gallery{padding:40px 0 50px;border-top:1px solid #382b46}
+.gallery h2{font-size:clamp(26px,3vw,38px);margin-bottom:22px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.shots a{display:flex;flex-direction:column;justify-content:space-between;background:#15101f;border:1px solid #49365d;border-radius:16px;overflow:hidden;cursor:zoom-in;transition:border-color .2s}
+.shots a:hover{border-color:#ffbba7}
+.shots img{width:100%;height:auto;margin:auto;display:block}
+.shots span{display:block;background:#21162f;padding:13px 18px;font-weight:600}
+.shots span:after{content:"⤢";float:right;font-size:22px;color:#ffbba7;line-height:1.15}
+dialog{padding:0;border-radius:14px;border:1px solid #634981;background:#1c1429;color:#fff6f3;width:fit-content;max-width:96vw;max-height:96dvh}
+dialog::backdrop{background:#070411e8}
+body:has(dialog[open]){overflow:hidden}
+.viewer{display:flex;align-items:center;padding:10px;gap:9px}
+.viewer strong{flex:1;text-align:center}
+.viewer button{font:26px/1 system-ui;background:#392455;color:#ffbba7;border:none;border-radius:9px;width:40px;height:40px;cursor:pointer}
+.viewer button:hover{background:#593784}
+#full{display:block;margin:auto;max-width:95vw;width:auto;height:auto;max-height:calc(95dvh - 85px)}
+@media(max-width:720px){.shots{grid-template-columns:1fr;gap:20px}nav a[href="#features"]{display:none}.gallery{padding:30px 0}.viewer{font-size:14px;gap:5px}}
+@media(max-width:440px){nav a[href="#news"]{display:none}nav a[href="#screenshots"]{display:inline}}
