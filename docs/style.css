@@ -91,3 +91,24 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:520px){nav a[href="#screenshots"]{display:none}.guide{padding-top:25px;font-size:16px}.guide dl div{display:block}.guide dt{margin-bottom:4px}.route{flex-direction:column;gap:0;padding:15px}.route span{transform:rotate(90deg)}}
 @media(max-width:380px){nav a[href="setup.html"],.guidePage nav a{display:inline}}
 .guide .jump a{display:inline-block}
+
+.example{margin:24px 0;padding:clamp(12px,3vw,24px);background:#1c1429;border:1px solid #49365d;border-radius:18px}
+.example figcaption{font-size:15px;color:#d6c8e6;margin-bottom:14px}
+.example figcaption b{color:#ffbba7}
+.example p{font-size:15px;margin-top:14px;color:#d6c8e6}
+.capture a{display:block;cursor:zoom-in}
+.capture img{display:block;width:100%;height:auto;border-radius:10px}
+.mock{color:#f8f8fc;padding:clamp(14px,3vw,26px);font-size:15px;font-weight:600;line-height:1.45;border-radius:12px}
+.dc{background:#292930;--tone:#a8b2ff;--field:#19191e;--line:#505058}
+.vrc{background:linear-gradient(115deg,#122932,#071720);--tone:#61e6e9;--field:#0d343c;--line:#38606b}
+.appHead{font-size:21px;display:flex;align-items:center;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.appHead span{color:var(--tone);font-size:15px;border-left:1px solid var(--line);padding-left:16px}
+.ports{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0}
+.choice{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:7px;background:var(--field);border:1px solid var(--line);font-weight:400;padding:13px;border-radius:8px}
+.choice:after{content:"";width:7px;height:7px;flex:none;transform:translateY(-2px) rotate(45deg);border:solid currentColor;border-width:0 2px 2px 0}
+.choice.cable{border-color:var(--tone);color:var(--tone);font-weight:650;box-shadow:0 0 0 1px var(--tone)}
+.micTest,.micStatus{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.micTest span{background:#505ace;padding:7px 15px;border-radius:7px}
+.micTest i{height:12px;background:repeating-linear-gradient(90deg,transparent 0 5px,#292930 5px 8px),linear-gradient(90deg,#61cc9d 45%,#545460 45%);flex:1;min-width:72px}
+.micStatus{color:var(--tone);gap:8px}
+@media(max-width:800px){.ports{grid-template-columns:1fr}.appHead{font-size:18px}.mock{font-size:14px}.choice{padding:12px 10px}}

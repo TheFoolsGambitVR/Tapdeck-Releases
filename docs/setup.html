@@ -7,7 +7,7 @@
 <title>Set up Tapdeck for Discord and VRChat on Windows</title>
 <meta name="description" content="Install VAC Lite and send your microphone and Tapdeck sounds to Discord or VRChat on Windows. Test your audio and fix feedback.">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body class="guidePage">
 <header class="wrap"><a class="brand" href="./"><img src="icon.png" width="40" height="40" alt="">Tapdeck</a>
@@ -37,6 +37,11 @@
 <div><dt>Local output</dt><dd>Your headphones or VR headset. Right-click a pad and toggle <strong>Hear locally</strong> to choose whether you hear that sound yourself.</dd></div>
 <div><dt>Virtual microphone</dt><dd><strong>VAC Lite — Line 1 (Virtual Audio Cable)</strong>. This is where Tapdeck sends the mix.</dd></div>
 </dl>
+<figure class="example capture">
+<figcaption><b>Tapdeck screenshot</b> · Sample USB headset</figcaption>
+<a href="audio-settings.png" target="_blank" rel="noopener"><img src="audio-settings.png" width="820" height="650" loading="lazy" alt="Tapdeck Audio settings with a USB headset for input and local output, VAC Lite Line 1 as the virtual microphone, Disable input mic unchecked and Voice chat checked."></a>
+<p>Your headset name may differ. Select the image to open it full size.</p>
+</figure>
 <p>Return to the soundboard, choose <strong>Add sounds</strong> and load a short clip. Turn on <strong>Voice chat</strong> in the bottom bar after selecting your devices. Changing the microphone can switch it off again.</p>
 <p><strong>Want sounds only?</strong> Enable <strong>Disable input mic</strong> in Audio and keep Voice chat on. Tapdeck will send your clips without capturing your voice.</p>
 <p class="test">Choose the app you use below. If you use both, repeat the input selection in each. Both apps can receive the same mix whenever their microphones are open.</p>
@@ -48,6 +53,18 @@
 <li>Set <strong>Input Device</strong> to <strong>Line 1 (Virtual Audio Cable)</strong>. Set <strong>Output Device</strong> to your headphones.</li>
 <li>Under <strong>Mic Test</strong>, select <strong>Let’s Check</strong>. Say a few words, then play a short pad. Listen for both in the test playback, then stop the test.</li>
 </ol>
+<figure class="example">
+<figcaption><b>Discord</b> · Illustrated example</figcaption>
+<div class="mock dc">
+<div class="appHead">Voice &amp; Video <span>Voice</span></div>
+<div class="ports">
+<div>Input Device<div class="choice cable">Line 1 (Virtual Audio Cable)</div></div>
+<div>Output Device<div class="choice">Headphones (USB Headset)</div></div>
+</div>
+<div class="micTest">Mic Test <span>Let’s Check</span><i aria-hidden="true"></i></div>
+</div>
+<p>Choose Line 1 under <strong>Input Device</strong>. Keep Discord’s output on the device you listen through.</p>
+</figure>
 <p class="test"><strong>Using Push to Talk?</strong> In a call, hold the talk key for the entire clip. A soundboard shortcut alone won’t open Discord’s mic.</p>
 </section>
 <section id="vrchat">
@@ -57,6 +74,18 @@
 <li>Open the Quick Menu and check the mic icon. If it’s crossed out, unmute. If you use Push to Talk, hold it while the sound plays.</li>
 <li>In a private instance, say a few words and play a quiet clip. Ask a friend to confirm they hear both. Adjust the pad volume in Tapdeck if the clip overpowers your voice.</li>
 </ol>
+<figure class="example">
+<figcaption><b>VRChat on PC</b> · Illustrated example</figcaption>
+<div class="mock vrc">
+<div class="appHead">Settings <span>Audio</span></div>
+<div class="ports">
+<div>Microphone<div class="choice cable">Line 1 (Virtual Audio Cable)</div></div>
+<div>Game audio output<div class="choice">Headphones (VR Headset)</div></div>
+</div>
+<div class="micStatus"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5m-4 0h8"/></svg> Mic unmuted</div>
+</div>
+<p>Look for Line 1 in the <strong>microphone</strong> selector. Your headset name and menu layout may differ.</p>
+</figure>
 <p class="test"><strong>OSC is optional.</strong> Voice chat works without it. Enable OSC only if you want avatar controls or movement to trigger sounds. A standalone Quest session cannot select a Windows virtual cable.</p>
 </section>
 <section id="help">
