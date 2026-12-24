@@ -1,0 +1,27 @@
+const signal = document.querySelector('#signal')
+for (const height of [8,16,22,14,32,45,22,14,32,66,89,46,31,61,24,13,21,36,59,85,100,74,45,24,49,31,16,24,40,58,34,15,9,22,42,25,12,18,9]) {
+  const bar = document.createElement('i')
+  bar.style.height = height + '%'
+  signal.append(bar)
+}
+async function latest() {
+  const response = await fetch('https://api.github.com/repos/TheFoolsGambitVR/Tapdeck-Releases/releases/latest', {credentials:'omit'})
+  if (!response.ok) return
+  const {tag_name,assets,body} = await response.json()
+  const setup = assets.find(asset => asset.name === 'TapdeckSetup.exe')
+  if (!setup || !/^v\d+\.\d+\.\d+$/.test(tag_name)) return
+  document.querySelector('#version').textContent = ' · ' + tag_name + ' · ' + (setup.size / 1048576).toFixed(1) + ' MB'
+  document.querySelector('#release').textContent = tag_name
+  const notes = []
+  for (const line of body.split(/\r?\n/)) {
+    const match = line.match(/^- \*\*(.+?)\*\* (.+)$/)
+    if (!match) continue
+    const item = document.createElement('li')
+    const title = document.createElement('strong')
+    title.textContent = match[1] + '. '
+    item.append(title,match[2])
+    notes.push(item)
+  }
+  if (notes.length) document.querySelector('#notes').replaceChildren(...notes)
+}
+latest().catch(() => {})

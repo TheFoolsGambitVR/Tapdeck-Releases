@@ -1,0 +1,41 @@
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#0f0b17;color:#fff6f3;font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+body,h1,h2,p{margin:0}
+.wrap{width:min(1140px,88%);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover,.news a{color:#ffbba7}
+header,nav,.brand,.download,.display{display:flex;align-items:center}
+header{justify-content:space-between;height:90px}
+.brand{gap:12px;font-size:25px;letter-spacing:-1px;font-weight:750}
+nav{gap:36px;font-size:15px;color:#e4daee;font-weight:550}
+.gh{border:1px solid #473955;padding:7px 17px;border-radius:10px}
+.hero{overflow:hidden;background:url(waves.svg) center/cover no-repeat,radial-gradient(ellipse 42% 70% at 72% 51%,#481b7b,transparent)}
+.split{display:grid;grid-template-columns:56% 44%;align-items:center;min-height:clamp(540px,45vw,675px);padding:45px 0 78px}
+h1{font-size:clamp(48px,5.4vw,77px);line-height:1.06;font-weight:780;letter-spacing:-.06em}
+em{font-style:normal;color:#ffbba7;background:linear-gradient(115deg,#ffcfaa,#ffad9d 55%,#d69bee);background-clip:text;-webkit-text-fill-color:transparent}
+.copy p{margin:25px 0 32px;max-width:465px;font-size:clamp(17px,1.4vw,20px);color:#d4c8df;text-shadow:0 1px 6px #0f0b17}
+.download{width:fit-content;gap:13px;background:linear-gradient(110deg,#ffd0b7,#f7a18f);color:#28142c;font-weight:730;letter-spacing:-.02em;padding:16px 26px;border-radius:13px;font-size:18px;box-shadow:0 9px 35px #f8917921,inset 0 1px #ffe7d9;transition:.2s}
+.download:hover{color:#180b22;filter:brightness(1.08);transform:translateY(-2px)}
+.meta{font-size:14px;color:#cfc0dc;margin:13px 0 0 3px;text-shadow:0 1px 6px #0f0b17}
+.art{width:min(83%,410px);margin:auto;perspective:1150px}
+.deck{transform:rotateX(29deg) rotateY(-16deg) rotateZ(15deg);background:linear-gradient(128deg,#6839a0,#341753 40%,#241135 83%);border:2px solid #9860c7;box-shadow:inset 2px 2px 3px #eac4ff85,inset -2px -2px 5px #0a021f,0 5px #3a1a5d,0 13px #241035,0 17px #150920,0 19px #643592,0 38px 42px #080311bf,0 0 90px #9f48ff42;border-radius:10%;padding:7% 7% 10%;container-type:inline-size}
+.display{justify-content:space-between;margin:1% 0 7%}
+.signal{display:flex;gap:1.1%;width:73%;height:18cqw;align-items:center;background:linear-gradient(#11091e,#211033);box-shadow:inset 2px 3px 7px #080014,0 2px #bc80eb6b;border-radius:3.8cqw;padding:2% 4%}
+.signal i{flex:1;background:#ffbba7;box-shadow:0 0 7px #ff987ca8;border-radius:8px}
+.dial{height:18cqw;width:18cqw;border-radius:50%;background:linear-gradient(140deg,#a274c5,#32184e 75%);box-shadow:0 1.5cqw #190d2a,0 2cqw 2cqw #10051e,inset 1px 2px 2px #ffe6ff;border:1cqw solid #26143f;outline:2px solid #fbb49e}
+.dial:after{content:"";display:block;width:1.3cqw;height:5cqw;border-radius:2cqw;margin:1cqw auto;background:#ffc3a6;transform-origin:50% 7cqw;transform:rotate(35deg)}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:6cqw 5cqw}
+.keys svg{width:100%;padding:25%;color:#e7ceff;stroke:currentColor;stroke-width:2.8;fill:none;stroke-linejoin:round;stroke-linecap:round;background:linear-gradient(145deg,#9451e0,#4d1b8a);border-radius:24%;box-shadow:inset 1px 2px 2px #edcaff96,inset -1px -2px 3px #351462,0 1.7cqw #37105e,0 2.4cqw #160827,0 3cqw 3cqw #150625}
+.keys .on{color:#512542;background:linear-gradient(140deg,#ffdfb9,#ff927f);box-shadow:inset 1px 2px 3px #fff2db,0 1.5cqw #b15367,0 2cqw #46142a,0 0 8cqw #ff947aae}
+.features,.news,footer{border-top:1px solid #382b46;padding:45px 0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:6%}
+h2{font-size:22px;letter-spacing:-.03em;margin-bottom:10px}
+article h2:before{content:"";display:inline-block;width:5px;height:17px;margin-right:12px;border-radius:8px;background:#ffbba7;box-shadow:0 0 14px #ff987c44}
+article p,.news p,li{color:#c4b7d2}
+.news h2{font-size:30px}.news span{color:#ffbba7}
+.news a{display:inline-block;margin-top:15px}
+ul{padding-left:22px}li{margin:8px 0}li::marker{color:#c28bff}strong{color:#fff6f3}
+footer{font-size:14px;color:#b6a7c7}
+@media(max-width:900px){.split{min-height:470px}h1{font-size:5.2vw}.copy p{max-width:95%}.features{gap:3%}h2{font-size:19px}}
+@media(max-width:720px){header{height:74px}.brand{font-size:21px;gap:7px}.brand img{width:32px;height:32px}nav{gap:17px;font-size:14px}.gh{display:none}.split{display:flex;flex-direction:column;padding:36px 0 60px;gap:36px}.copy{text-align:center}.copy p{margin:19px auto 24px;max-width:420px}.download{margin:auto;font-size:17px}.art{width:min(70%,295px)}h1{font-size:min(10vw,56px)}.hero{background-size:auto 52%,100% 70%;background-position:center bottom}.features{grid-template-columns:1fr;gap:26px}.features,.news,footer{padding:32px 0}}
+@media(max-width:380px){nav a:first-child{display:none}.download{padding:14px 16px}}
