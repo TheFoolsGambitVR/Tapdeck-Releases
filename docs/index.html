@@ -7,13 +7,13 @@
 <title>Tapdeck — Windows soundboard for voice chat and roleplay</title>
 <meta name="description" content="Bring your own sounds to voice chat and VRChat. Download Tapdeck for Windows and create character profiles, trigger clips with hotkeys and mix audio live.">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script defer src="release.js?v=2"></script>
 <script defer src='scroll.js'></script>
 </head>
 <body>
 <header class="wrap"><a class="brand" href="./"><img src="icon.png" width="40" height="40" alt="">Tapdeck</a>
-<nav><a href="#screenshots">Screenshots</a><a href="#features">Features</a><a href="#setup">Setup guide</a><a href="#news">What’s new</a><a class="gh" href="https://github.com/TheFoolsGambitVR/Tapdeck-Releases">GitHub ↗</a></nav></header>
+<nav><a href="#screenshots">Screenshots</a><a href="#features">Features</a><a href="#setup">Setup guide</a><a href="#security">Security</a><a href="#news">What’s new</a><a class="gh" href="https://github.com/TheFoolsGambitVR/Tapdeck-Releases">GitHub ↗</a></nav></header>
 <main>
 <section class="hero"><div class="wrap split">
 <div class="copy">
@@ -138,6 +138,25 @@
 <details><summary>How do I go back to my regular microphone?</summary><p>Turn off <strong>Voice chat</strong> in Tapdeck and choose your physical microphone again in Discord or VRChat. <strong>Stop all</strong> ends sound playback but leaves Voice chat active. You can leave the cable installed.</p></details>
 </section>
 <p class="refs"><a href="setup.html">Open the standalone guide ↗</a></p><p class="refs">Official help &nbsp; <a href="https://vac.muzychenko.net/en/usage.htm">Virtual Audio Cable</a> · <a href="https://support.discord.com/hc/en-us/articles/360020641332-Mic-Testing">Discord mic test</a> · <a href="https://help.vrchat.com/hc/en-us/articles/1500002248141-My-microphone-isn-t-working">VRChat microphone</a></p>
+</section>
+<section class="wrap security" id="security" aria-labelledby="securityTitle">
+<h2 id="securityTitle">Security <span>Tapdeck 1.0.10</span></h2>
+<p>After a Defender alert during download, we submitted both files from <a href="https://github.com/TheFoolsGambitVR/Tapdeck-Releases/releases/tag/v1.0.10">version 1.0.10</a> to Microsoft Security Intelligence. These results apply only to those files. Later versions are outside the scope of this review.</p>
+<div class="reports">
+<article>
+<h3>Tapdeck.exe <small>v1.0.10</small></h3>
+<p class="finding">Not malware</p>
+<p>Microsoft’s final determination for the app was “Not malware.” The report still listed a cloud detection, while the client scan showed no malware.</p>
+<details><summary>App SHA-256</summary><code>AB4C25C95EFFCF5AD83E9989EB75B9051681D63BDA2F30FBE7145710F1967FD4</code></details>
+</article>
+<article>
+<h3>TapdeckSetup.exe <small>v1.0.10</small></h3>
+<p class="finding">No positive detection</p>
+<p>Microsoft’s analysts reported no positive scanner results and no telemetry indicators for the installer. They closed the case without further action.</p>
+<details><summary>Installer SHA-256</summary><code>9E0E9E58562D1FC1F230F28206DC7D0B899856C7DFDF3AA1C44B85D67F35B505</code></details>
+</article>
+</div>
+<p>For the current installer’s SHA-256, see the <a href="https://github.com/TheFoolsGambitVR/Tapdeck-Releases/releases/latest">latest release notes ↗</a>.</p>
 </section>
 <section class="wrap news" id="news"><h2>What’s new <span id="release"></span></h2>
 <ul id="notes"><li>Tapdeck can update directly from the installer without running setup or changing your audio drivers.</li></ul>
